@@ -1,645 +1,799 @@
+<!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Uzm. Klnk. Psk. Elifnur Yeşiltaş | Klinik Psikolog</title>
-    <meta name="description" content="Uzman Klinik Psikolog Elifnur Yeşiltaş - 12 yaş üzeri ergenler ve yetişkinlere yönelik, dinamik - bütüncül yaklaşımlar doğrultusunda online / yüz yüze bireysel danışmanlık.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Lora:ital,wght@0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
-    <style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uzm. Klnk. Psk. Elifnur Yeşiltaş | Klinik Psikolog</title>
+  <meta name="description" content="Uzman Klinik Psikolog Elifnur Yeşiltaş - 12 yaş üzeri ergenler ve yetişkinlere yönelik, dinamik - bütüncül yaklaşımlar doğrultusunda online / yüz yüze bireysel danışmanlık." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
     :root {
-        --bg-cream: #F8F6F1;
-        --bg-card: #FFFFFF;
-        --sage: #5E7A67;
-        --sage-dark: #455D4D;
-        --sage-light: #E9EFEA;
-        --slate: #2D3734;
-        --text-muted: #5A6561;
-        --border: #E2DDD3;
-        --radius: 16px;
-        --shadow: 0 10px 30px rgba(45, 55, 52, 0.06);
+      --bg-cream: #F8F6F1;
+      --bg-card: #FFFFFF;
+      --sage: #5E7A67;
+      --sage-dark: #455D4D;
+      --sage-light: #E9EFEA;
+      --slate: #2D3734;
+      --text-muted: #5A6561;
+      --border: #E2DDD3;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(45, 55, 52, 0.06);
     }
 
     * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
 
     html {
-        scroll-behavior: smooth;
+      scroll-behavior: smooth;
     }
 
     body {
-        font-family: 'DM Sans', sans-serif;
-        background-color: var(--bg-cream);
-        color: var(--slate);
-        line-height: 1.7;
-        -webkit-font-smoothing: antialiased;
+      font-family: 'DM Sans', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--slate);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
     }
 
     h1, h2, h3 {
-        font-family: 'Lora', serif;
-        font-weight: 600;
-        line-height: 1.25;
-        color: var(--slate);
+      font-family: 'Lora', serif;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--slate);
     }
 
     a {
-        color: inherit;
-        text-decoration: none;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
     }
 
     .container {
-        width: 100%;
-        max-width: 1080px;
-        margin: 0 auto;
-        padding: 0 24px;
-    }/* Header */
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
 
+    /* Header */
     header {
-        position: sticky;
-        top: 0;
-        z-index: 100;
-        background: rgba(248, 246, 241, 0.92);
-        backdrop-filter: blur(10px);
-        border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(248, 246, 241, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
     }
 
     .nav {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
     }
 
     .brand {
-        font-family: 'Lora', serif;
-        font-size: 1.2rem;
-        font-weight: 600;
-        color: var(--slate);
+      font-family: 'Lora', serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--slate);
     }
 
     .brand span {
-        display: block;
-        font-family: 'DM Sans', sans-serif;
-        font-size: 0.72rem;
-        font-weight: 500;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--sage);
+      display: block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--sage);
     }
 
     .nav-links {
-        display: flex;
-        gap: 28px;
-        align-items: center;
-        font-size: 0.95rem;
-        font-weight: 500;
-        color: var(--text-muted);
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-muted);
     }
 
-    .nav-links a:hover {
-        color: var(--sage-dark);
+    .nav-links a:hover,
+    .dropdown-toggle:hover {
+      color: var(--sage-dark);
+    }
+
+    /* Dropdown */
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-toggle {
+      background: none;
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      padding: 6px 0;
+    }
+
+    .dropdown-caret {
+      font-size: 0.72rem;
+      transition: transform 0.2s ease;
+    }
+
+    .dropdown.open .dropdown-caret {
+      transform: rotate(180deg);
+    }
+
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: calc(100% + 10px);
+      left: 50%;
+      transform: translateX(-50%);
+      min-width: 220px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      padding: 8px;
+      z-index: 200;
+    }
+
+    .dropdown.open .dropdown-menu {
+      display: block;
+    }
+
+    .dropdown-menu a {
+      display: block;
+      padding: 10px 14px;
+      border-radius: 10px;
+      color: var(--slate);
+      font-size: 0.92rem;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .dropdown-menu a:hover {
+      background: var(--sage-light);
+      color: var(--sage-dark);
     }
 
     .nav-cta {
-        background: var(--sage);
-        color: #fff !important;
-        padding: 10px 20px;
-        border-radius: 999px;
-        transition: background 0.2s ease;
+      background: var(--sage);
+      color: #fff !important;
+      padding: 10px 20px;
+      border-radius: 999px;
+      transition: background 0.2s ease;
     }
 
     .nav-cta:hover {
-        background: var(--sage-dark);
-    }/* Hero */
+      background: var(--sage-dark);
+    }
 
+    /* Hero */
     .hero {
-        padding: 88px 0 72px;
+      padding: 88px 0 72px;
     }
 
     .hero-grid {
-        display: grid;
-        grid-template-columns: 1.25fr 0.75fr;
-        gap: 48px;
-        align-items: center;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      align-items: center;
     }
 
     .hero h1 {
-        font-size: clamp(2.2rem, 4vw, 3.1rem);
-        margin-bottom: 20px;
+      font-size: clamp(2.2rem, 4vw, 3.1rem);
+      margin-bottom: 20px;
     }
 
     .hero p {
-        font-size: 1.08rem;
-        color: var(--text-muted);
-        margin-bottom: 32px;
-        max-width: 560px;
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      max-width: 560px;
     }
 
     .btn-group {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
     }
 
     .btn-primary {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        background: var(--sage);
-        color: #fff;
-        padding: 14px 26px;
-        border-radius: 999px;
-        font-weight: 500;
-        transition: transform 0.15s ease, background 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--sage);
+      color: #fff;
+      padding: 14px 26px;
+      border-radius: 999px;
+      font-weight: 500;
+      transition: transform 0.15s ease, background 0.2s ease;
     }
 
     .btn-primary:hover {
-        background: var(--sage-dark);
-        transform: translateY(-1px);
+      background: var(--sage-dark);
+      transform: translateY(-1px);
     }
 
     .btn-secondary {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        background: transparent;
-        color: var(--slate);
-        border: 1px solid var(--border);
-        padding: 14px 26px;
-        border-radius: 999px;
-        font-weight: 500;
-        transition: border-color 0.2s ease, background 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--slate);
+      border: 1px solid var(--border);
+      padding: 14px 26px;
+      border-radius: 999px;
+      font-weight: 500;
+      transition: border-color 0.2s ease, background 0.2s ease;
     }
 
     .btn-secondary:hover {
-        border-color: var(--sage);
-        background: var(--sage-light);
+      border-color: var(--sage);
+      background: var(--sage-light);
     }
 
     .hero-card {
-        background: var(--bg-card);
-        border: 1px solid var(--border);
-        border-radius: 24px;
-        padding: 36px 28px;
-        box-shadow: var(--shadow);
-        text-align: center;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 28px;
+      box-shadow: var(--shadow);
+      text-align: center;
     }
 
-    .avatar-placeholder {
-        width: 112px;
-        height: 112px;
-        border-radius: 50%;
-        background: var(--sage-light);
-        color: var(--sage-dark);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-family: 'Lora', serif;
-        font-size: 2.2rem;
-        font-weight: 600;
-        margin: 0 auto 20px;
-        border: 3px solid #fff;
-        box-shadow: 0 6px 18px rgba(94, 122, 103, 0.18);
+    .avatar-img {
+      width: 136px;
+      height: 136px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      margin: 0 auto 20px;
+      display: block;
+      border: 3px solid #fff;
+      box-shadow: 0 8px 22px rgba(94, 122, 103, 0.22);
+      background: var(--sage-light);
     }
 
     .hero-card h3 {
-        font-size: 1.35rem;
-        margin-bottom: 6px;
+      font-size: 1.35rem;
+      margin-bottom: 6px;
     }
 
     .hero-card .role {
-        font-size: 0.9rem;
-        color: var(--sage);
-        font-weight: 500;
-        margin-bottom: 18px;
+      font-size: 0.9rem;
+      color: var(--sage);
+      font-weight: 500;
+      margin-bottom: 18px;
     }
 
     .hero-card .meta {
-        font-size: 0.9rem;
-        color: var(--text-muted);
-        padding-top: 16px;
-        border-top: 1px solid var(--border);
-    }/* Sections */
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
 
+    /* Sections */
     section {
-        padding: 72px 0;
+      padding: 72px 0;
     }
 
     .section-header {
-        max-width: 640px;
-        margin-bottom: 40px;
+      max-width: 640px;
+      margin-bottom: 36px;
     }
 
     .section-header h2 {
-        font-size: clamp(1.75rem, 3vw, 2.3rem);
-        margin-bottom: 12px;
+      font-size: clamp(1.75rem, 3vw, 2.3rem);
+      margin-bottom: 12px;
     }
 
     .section-header p {
-        color: var(--text-muted);
-        font-size: 1.02rem;
-    }/* About */
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
 
+    /* About */
     .about-card {
-        background: var(--bg-card);
-        border: 1px solid var(--border);
-        border-radius: 24px;
-        padding: 40px;
-        box-shadow: var(--shadow);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: var(--shadow);
     }
 
     .about-card p {
-        font-size: 1.05rem;
-        color: var(--slate);
-        line-height: 1.85;
+      font-size: 1.05rem;
+      color: var(--slate);
+      line-height: 1.85;
     }
 
     .about-highlights {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
-        margin-top: 32px;
-        padding-top: 28px;
-        border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 32px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
     }
 
     .highlight-item strong {
-        display: block;
-        font-family: 'Lora', serif;
-        font-size: 1.05rem;
-        color: var(--sage-dark);
-        margin-bottom: 4px;
+      display: block;
+      font-family: 'Lora', serif;
+      font-size: 1.05rem;
+      color: var(--sage-dark);
+      margin-bottom: 4px;
     }
 
     .highlight-item span {
-        font-size: 0.9rem;
-        color: var(--text-muted);
-    }/* Areas & Methods */
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
 
+    /* Hizmetler Accordion / Menu */
+    .services-accordion {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .accordion-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      background: var(--bg-card);
+      border: none;
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+      font-family: 'Lora', serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--slate);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .accordion-trigger:hover {
+      background: var(--sage-light);
+      color: var(--sage-dark);
+    }
+
+    .accordion-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--sage-light);
+      color: var(--sage-dark);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .accordion-item.open .accordion-icon {
+      transform: rotate(45deg);
+      background: var(--sage);
+      color: #fff;
+    }
+
+    .accordion-panel {
+      display: none;
+      padding: 0 28px 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    .accordion-item.open .accordion-panel {
+      display: block;
+      padding-top: 24px;
+    }
+
+    /* Areas & Methods */
     .areas-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-        gap: 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
     }
 
     .area-card {
-        background: var(--bg-card);
-        border: 1px solid var(--border);
-        border-radius: var(--radius);
-        padding: 20px 22px;
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
     .area-card:hover {
-        transform: translateY(-2px);
-        border-color: var(--sage);
-        box-shadow: var(--shadow);
+      transform: translateY(-2px);
+      border-color: var(--sage);
     }
 
     .area-dot {
-        width: 8px;
-        height: 8px;
-        border-radius: 50%;
-        background: var(--sage);
-        flex-shrink: 0;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--sage);
+      flex-shrink: 0;
     }
 
     .area-card span {
-        font-size: 0.98rem;
-        font-weight: 500;
-        color: var(--slate);
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: var(--slate);
     }
 
     .methods-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-        gap: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
     }
 
     .method-card {
-        background: var(--bg-card);
-        border: 1px solid var(--border);
-        border-radius: var(--radius);
-        padding: 26px 24px;
-        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
     .method-card:hover {
-        transform: translateY(-3px);
-        border-color: var(--sage);
-        box-shadow: var(--shadow);
+      transform: translateY(-2px);
+      border-color: var(--sage);
     }
 
     .method-num {
-        font-family: 'Lora', serif;
-        font-size: 0.9rem;
-        color: var(--sage);
-        margin-bottom: 10px;
-        display: block;
+      font-family: 'Lora', serif;
+      font-size: 0.88rem;
+      color: var(--sage);
+      margin-bottom: 8px;
+      display: block;
     }
 
     .method-card h3 {
-        font-size: 1.12rem;
-        font-weight: 600;
-    }/* Contact */
+      font-size: 1.08rem;
+      font-weight: 600;
+    }
 
+    /* Contact */
     .contact-box {
-        background: var(--sage-dark);
-        color: #fff;
-        border-radius: 24px;
-        padding: 56px 40px;
-        text-align: center;
-        box-shadow: var(--shadow);
+      background: var(--sage-dark);
+      color: #fff;
+      border-radius: 24px;
+      padding: 56px 40px;
+      text-align: center;
+      box-shadow: var(--shadow);
     }
 
     .contact-box h2 {
-        color: #fff;
-        font-size: clamp(1.75rem, 3vw, 2.3rem);
-        margin-bottom: 14px;
+      color: #fff;
+      font-size: clamp(1.75rem, 3vw, 2.3rem);
+      margin-bottom: 14px;
     }
 
     .contact-box p {
-        color: #E0EAE3;
-        max-width: 520px;
-        margin: 0 auto 28px;
-        font-size: 1.02rem;
+      color: #E0EAE3;
+      max-width: 520px;
+      margin: 0 auto 28px;
+      font-size: 1.02rem;
     }
 
     .contact-pills {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
     }
 
     .contact-pill {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        background: #fff;
-        color: var(--slate);
-        padding: 16px 28px;
-        border-radius: 999px;
-        font-size: 1.05rem;
-        font-weight: 600;
-        transition: transform 0.15s ease, box-shadow 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #fff;
+      color: var(--slate);
+      padding: 16px 28px;
+      border-radius: 999px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      transition: transform 0.15s ease, box-shadow 0.2s ease;
     }
 
     .contact-pill:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
-    }/* Footer */
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+    }
 
+    /* Footer */
     footer {
-        border-top: 1px solid var(--border);
-        padding: 36px 0;
-        text-align: center;
-        font-size: 0.88rem;
-        color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding: 36px 0;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--text-muted);
     }
 
     footer p + p {
-        margin-top: 8px;
-        font-size: 0.8rem;
-    }/* Responsive */
+      margin-top: 8px;
+      font-size: 0.8rem;
+    }
 
+    /* Responsive */
     @media (max-width: 820px) {
-        .hero-grid {
-            grid-template-columns: 1fr;
-            gap: 32px;
-        }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
 
-        .hero {
-            padding: 56px 0 48px;
-        }
+      .hero {
+        padding: 56px 0 48px;
+      }
 
-        .about-highlights {
-            grid-template-columns: 1fr;
-        }
+      .about-highlights {
+        grid-template-columns: 1fr;
+      }
 
-        .about-card, .contact-box {
-            padding: 28px 22px;
-        }
+      .about-card, .contact-box {
+        padding: 28px 22px;
+      }
 
-        .nav-links {
-            gap: 16px;
-            font-size: 0.88rem;
-        }
+      .nav-links {
+        gap: 16px;
+        font-size: 0.88rem;
+      }
     }
 
     @media (max-width: 600px) {
-        .nav-links a:not(.nav-cta) {
-            display: none;
-        }
+      .nav-links a:not(.nav-cta) {
+        display: none;
+      }
     }
-    </style>
+  </style>
 </head>
 <body>
 
-    <header>
-        <div class="container nav">
-            <a href="#" class="brand">
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        Elifnur Yeşiltaş
+        <span>Uzman Klinik Psikolog</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#hakkimda">Hakkımda</a>
+        <div class="dropdown" id="servicesDropdown">
+          <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="servicesMenu">
+            Hizmetler <span class="dropdown-caret">▼</span>
+          </button>
+          <div class="dropdown-menu" id="servicesMenu" role="menu">
+            <a href="#hizmetler" data-open="alanlar">Çalışma Alanları</a>
+            <a href="#hizmetler" data-open="yontemler">Çalışma Yöntemleri</a>
+          </div>
+        </div>
+        <a href="#iletisim" class="nav-cta">İletişim</a>
+      </nav>
+    </div>
+  </header>
 
-                        Elifnur Yeşiltaş
-                        
-                <span>Uzman Klinik Psikolog</span>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Hayat geriye doğru anlaşılır ancak ileriye doğru yaşanır.</h1>
+          <p>
+            12 yaş üzeri ergenler ve yetişkinlere yönelik, dinamik - bütüncül yaklaşımlar doğrultusunda online / yüz yüze bireysel danışmanlık çalışmaları yürütüyorum.
+          </p>
+          <div class="btn-group">
+            <a href="#iletisim" class="btn-primary">İletişime Geç</a>
+            <a href="#hizmetler" class="btn-secondary">Hizmetler</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <img src="IMG_3118.jpg" alt="Uzm. Klnk. Psk. Elifnur Yeşiltaş" class="avatar-img" />
+          <h3>Elifnur Yeşiltaş</h3>
+          <div class="role">Uzman Klinik Psikolog</div>
+          <div class="meta">
+            İstanbul Kent Üniversitesi<br />
+            Klinik Psikoloji Yüksek Lisans
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="hakkimda">
+      <div class="container">
+        <div class="section-header">
+          <h2>Hakkımda</h2>
+          <p>Eğitim geçmişim, klinik deneyimim ve terapi yaklaşımım.</p>
+        </div>
+        <div class="about-card">
+          <p>
+            İstanbul Kent Üniversitesi Psikoloji Bölümü’nden onur öğrencisi olarak mezun olmuştur. Yüksek lisansını aynı üniversitede Klinik Psikoloji alanında yüksek onur derecesi ile tamamlamıştır. Eğitim sürecinde çeşitli danışmanlık merkezlerinde stajyer psikolog olarak görev almıştır. Aynı zamanda birçok sosyal sorumluluk projesinde gönüllü olarak çalışmıştır. Yüksek lisans eğitimi sırasında Dinamik ve Bütüncül Yaklaşıma yönelerek bu alanlarla ilgili eğitim ve süpervizyon almıştır. Bu yöntemlerle 12 yaş üstü ergenler ve yetişkinlerle birlikte çalışmaktadır.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <strong>Lisans &amp; Yüksek Lisans</strong>
+              <span>İstanbul Kent Üniversitesi (Onur / Yüksek Onur)</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Çalışma Grubu</strong>
+              <span>12 yaş üstü ergenler ve yetişkinler</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Odak Alanı</strong>
+              <span>Bütüncül Yaklaşım</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hizmetler">
+      <div class="container">
+        <div class="section-header">
+          <h2>Hizmetler</h2>
+          <p>Başlıklara tıklayarak çalışma alanları ve çalışma yöntemleri menüsünü açabilirsiniz.</p>
+        </div>
+
+        <div class="services-accordion">
+          <div class="accordion-item" id="acc-alanlar">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-alanlar">
+              <span>Çalışma Alanları</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-panel" id="panel-alanlar">
+              <div class="areas-grid">
+                <div class="area-card"><span class="area-dot"></span><span>İlişkisel Çatışmalar</span></div>
+                <div class="area-card"><span class="area-dot"></span><span>Kaygı Bozuklukları</span></div>
+                <div class="area-card"><span class="area-dot"></span><span>Depresyon</span></div>
+                <div class="area-card"><span class="area-dot"></span><span>Çocukluk Çağı Travmaları</span></div>
+                <div class="area-card"><span class="area-dot"></span><span>Özgüven Problemleri</span></div>
+                <div class="area-card"><span class="area-dot"></span><span>Obsesif Kompulsif Bozukluk</span></div>
+                <div class="area-card"><span class="area-dot"></span><span>Sınav Kaygısı</span></div>
+                <div class="area-card"><span class="area-dot"></span><span>Panik Atak</span></div>
+                <div class="area-card"><span class="area-dot"></span><span>Uyku Problemleri</span></div>
+                <div class="area-card"><span class="area-dot"></span><span>Takıntılar</span></div>
+                <div class="area-card"><span class="area-dot"></span><span>Yeme Problemleri</span></div>
+                <div class="area-card"><span class="area-dot"></span><span>Kayıp ve Yas Süreçleri</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" id="acc-yontemler">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-yontemler">
+              <span>Çalışma Yöntemleri</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-panel" id="panel-yontemler">
+              <div class="methods-grid">
+                <div class="method-card">
+                  <span class="method-num">01</span>
+                  <h3>Psikodinamik Yaklaşım</h3>
+                </div>
+                <div class="method-card">
+                  <span class="method-num">02</span>
+                  <h3>Şema Terapi</h3>
+                </div>
+                <div class="method-card">
+                  <span class="method-num">03</span>
+                  <h3>Varoluşçu Analiz</h3>
+                </div>
+                <div class="method-card">
+                  <span class="method-num">04</span>
+                  <h3>Bilişsel Davranışçı Terapi</h3>
+                </div>
+                <div class="method-card">
+                  <span class="method-num">05</span>
+                  <h3>İlişkisel Analiz</h3>
+                </div>
+                <div class="method-card">
+                  <span class="method-num">06</span>
+                  <h3>Transaksiyonel Analiz</h3>
+                </div>
+                <div class="method-card">
+                  <span class="method-num">07</span>
+                  <h3>Çözüm Odaklı Yaklaşım</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="iletisim">
+      <div class="container">
+        <div class="contact-box">
+          <h2>İletişim</h2>
+          <p>
+            Sorularınız ve bilgi almak için e-posta adresinden veya WhatsApp üzerinden ulaşabilirsiniz.
+          </p>
+          <div class="contact-pills">
+            <a href="mailto:elifnur.yesiltas@gmail.com" class="contact-pill">
+              ✉️ elifnur.yesiltas@gmail.com
             </a>
-            <nav class="nav-links">
-                <a href="#hakkimda">Hakkımda</a>
-                <a href="#alanlar">Çalışma Alanları</a>
-                <a href="#yontemler">Çalışma Yöntemleri</a>
-                <a href="#iletisim" class="nav-cta">İletişim</a>
-            </nav>
+            <a href="https://wa.me/905542409831" target="_blank" rel="noopener noreferrer" class="contact-pill">
+              💬 0554 240 98 31
+            </a>
+          </div>
         </div>
-    </header>
+      </div>
+    </section>
+  </main>
 
-    <main>
-        <section class="hero">
-            <div class="container hero-grid">
-                <div>
-                    <h1>Hayat geriye doğru anlaşılır ancak ileriye doğru yaşanır.</h1>
-                    <p>
-                                12 yaş üzeri ergenler ve yetişkinlere yönelik, dinamik - bütüncül yaklaşımlar doğrultusunda online / yüz yüze bireysel danışmanlık çalışmaları yürütüyorum.
-                              </p>
-                    <div class="btn-group">
-                        <a href="#iletisim" class="btn-primary">İletişime Geç</a>
-                        <a href="#alanlar" class="btn-secondary">Çalışma Alanları</a>
-                    </div>
-                </div>
-                <aside class="hero-card">
-                    <div class="avatar-placeholder">EY</div>
-                    <h3>Elifnur Yeşiltaş</h3>
-                    <div class="role">Uzman Klinik Psikolog</div>
-                    <div class="meta">
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Uzm. Klnk. Psk. Elifnur Yeşiltaş. Tüm hakları saklıdır.</p>
+      <p>Bu web sitesi bilgilendirme amaçlıdır; tanı veya tedavi yerine geçmez.</p>
+    </div>
+  </footer>
 
-                                    İstanbul Kent Üniversitesi
-                        <br>
+  <script>
+    // Üst menüdeki "Hizmetler" açılır menüsü
+    const dropdown = document.getElementById('servicesDropdown');
+    const toggle = dropdown.querySelector('.dropdown-toggle');
 
-                                    Klinik Psikoloji Yüksek Lisans
-                                  
-                    </div>
-                </aside>
-            </div>
-        </section>
+    toggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = dropdown.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
 
-        <section id="hakkimda">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Hakkımda</h2>
-                </div>
-                <div class="about-card">
-                    <p>
-                                İstanbul Kent Üniversitesi Psikoloji Bölümü’nden onur öğrencisi olarak mezun olmuştur. Yüksek lisansını aynı üniversitede Klinik Psikoloji alanında yüksek onur derecesi ile tamamlamıştır. Eğitim sürecinde çeşitli danışmanlık merkezlerinde stajyer psikolog olarak görev almıştır. Aynı zamanda birçok sosyal sorumluluk projesinde gönüllü olarak çalışmıştır. Yüksek lisans eğitimi sırasında Dinamik ve Bütüncül Yaklaşıma yönelerek bu alanlarla ilgili eğitim ve süpervizyon almıştır. Bu yöntemlerle 12 yaş üstü ergenler ve yetişkinlerle birlikte çalışmaktadır.
-                              </p>
-                    <div class="about-highlights">
-                        <div class="highlight-item">
-                            <strong>Lisans &amp; Yüksek Lisans</strong>
-                            <span>İstanbul Kent Üniversitesi (Onur / Yüksek Onur)</span>
-                        </div>
-                        <div class="highlight-item">
-                            <strong>Çalışma Grubu</strong>
-                            <span>12 yaş üstü ergenler ve yetişkinler</span>
-                        </div>
-                        <div class="highlight-item">
-                            <strong>Odak Alanı</strong>
-                            <span>Bütüncül Yaklaşım</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+    document.addEventListener('click', () => {
+      dropdown.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
 
-        <section id="alanlar">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Çalışma Alanları</h2>
-                    <p>Bireysel danışmanlık sürecinde ele alınan başlıca konular.</p>
-                </div>
-                <div class="areas-grid">
-                    <div class="area-card">
-                        <span class="area-dot"></span>
-                        <span>İlişkisel Çatışmalar</span>
-                    </div>
-                    <div class="area-card">
-                        <span class="area-dot"></span>
-                        <span>Kaygı Bozuklukları</span>
-                    </div>
-                    <div class="area-card">
-                        <span class="area-dot"></span>
-                        <span>Depresyon</span>
-                    </div>
-                    <div class="area-card">
-                        <span class="area-dot"></span>
-                        <span>Çocukluk Çağı Travmaları</span>
-                    </div>
-                    <div class="area-card">
-                        <span class="area-dot"></span>
-                        <span>Özgüven Problemleri</span>
-                    </div>
-                    <div class="area-card">
-                        <span class="area-dot"></span>
-                        <span>Obsesif Kompulsif Bozukluk</span>
-                    </div>
-                    <div class="area-card">
-                        <span class="area-dot"></span>
-                        <span>Sınav Kaygısı</span>
-                    </div>
-                    <div class="area-card">
-                        <span class="area-dot"></span>
-                        <span>Panik Atak</span>
-                    </div>
-                    <div class="area-card">
-                        <span class="area-dot"></span>
-                        <span>Uyku Problemleri</span>
-                    </div>
-                    <div class="area-card">
-                        <span class="area-dot"></span>
-                        <span>Takıntılar</span>
-                    </div>
-                    <div class="area-card">
-                        <span class="area-dot"></span>
-                        <span>Yeme Problemleri</span>
-                    </div>
-                    <div class="area-card">
-                        <span class="area-dot"></span>
-                        <span>Kayıp ve Yas Süreçleri</span>
-                    </div>
-                </div>
-            </div>
-        </section>
+    // Hizmetler bölümündeki açılır/kapanır menüler
+    document.querySelectorAll('.accordion-trigger').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.accordion-item');
+        const isOpen = item.classList.toggle('open');
+        btn.setAttribute('aria-expanded', isOpen);
+      });
+    });
 
-        <section id="yontemler">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Çalışma Yöntemleri</h2>
-                    <p>Danışanın ihtiyacına göre bütüncül bir bakış açısıyla faydalanılan terapi yaklaşımları.</p>
-                </div>
-                <div class="methods-grid">
-                    <div class="method-card">
-                        <span class="method-num">01</span>
-                        <h3>Psikodinamik Yaklaşım</h3>
-                    </div>
-                    <div class="method-card">
-                        <span class="method-num">02</span>
-                        <h3>Şema Terapi</h3>
-                    </div>
-                    <div class="method-card">
-                        <span class="method-num">03</span>
-                        <h3>Varoluşçu Analiz</h3>
-                    </div>
-                    <div class="method-card">
-                        <span class="method-num">04</span>
-                        <h3>Bilişsel Davranışçı Terapi</h3>
-                    </div>
-                    <div class="method-card">
-                        <span class="method-num">05</span>
-                        <h3>İlişkisel Analiz</h3>
-                    </div>
-                    <div class="method-card">
-                        <span class="method-num">06</span>
-                        <h3>Transaksiyonel Analiz</h3>
-                    </div>
-                    <div class="method-card">
-                        <span class="method-num">07</span>
-                        <h3>Çözüm Odaklı Yaklaşım</h3>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="iletisim">
-            <div class="container">
-                <div class="contact-box">
-                    <h2>İletişim</h2>
-                    <p>
-                                Sorularınız ve bilgi almak için aşağıdaki e-posta adresinden veya telefon numarasından ulaşabilirsiniz.
-                              </p>
-                    <div class="contact-pills">
-                        <a href="mailto:elifnur.yesiltas@gmail.com" class="contact-pill">
-                                      elifnur.yesiltas@gmail.com
-                                    </a>
-                        <a href="tel:+905542409831" class="contact-pill">
-                                      0554 240 98 31
-                                    </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>© 2026 Uzm. Klnk. Psk. Elifnur Yeşiltaş. Tüm hakları saklıdır.</p>
-            <p>Bu web sitesi bilgilendirme amaçlıdır; tanı veya tedavi yerine geçmez.</p>
-        </div>
-    </footer>
+    // Üst menüden alt başlığa tıklanınca ilgili bölümü aç ve kaydır
+    dropdown.querySelectorAll('a[data-open]').forEach((link) => {
+      link.addEventListener('click', () => {
+        const target = link.getAttribute('data-open');
+        const item = document.getElementById('acc-' + target);
+        if (item) {
+          item.classList.add('open');
+          item.querySelector('.accordion-trigger').setAttribute('aria-expanded', 'true');
+        }
+        dropdown.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
 
 </body>
 </html>
